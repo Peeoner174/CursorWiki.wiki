@@ -38,3 +38,4 @@ https://www.reddit.com/?count=25&after=t3_49i88b
 In this case, the page size is always fixed to 25, so that isn’t part of the URL. The count field is actually just cosmetic and tells the UI where to count from for the post numbers on the left. 
 Курсор должен иметь какие-то метаданные, на основание которых можно идентифицировать его позицию, это может быть timestamp и видимость
 every item in the paginated list has its own cursor
+This means that, if we want to, we can ask for 10 friends starting from the middle of the list we last fetched.
